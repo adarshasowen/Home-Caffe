@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Adarsh's</title>
+    <!-- Use Tailwind CSS for a clean, minimalist design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Use a clean, elegant serif for headers and a simple sans-serif for body text */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Inter:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .header-font {
+            font-family: 'Noto Serif JP', serif;
+        }
+    </style>
+</head>
+<body class="bg-stone-200 text-stone-800 min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-xl w-full bg-stone-100 p-8 md:p-12 rounded-2xl shadow-xl space-y-12">
+
+        <!-- Header -->
+        <header class="text-center">
+            <h1 class="header-font text-5xl md:text-6xl font-bold tracking-wide text-neutral-900">Adarsh's</h1>
+            <p class="mt-2 text-xl text-stone-500">Home Caffe</p>
+        </header>
+
+        <!-- Menu Items List -->
+        <div class="space-y-8 md:space-y-10">
+            <!-- Espresso Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://i1.wp.com/comohacercafe.com/wp-content/uploads/2020/03/espresso.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/150x150/f5f5f4/57534e?text=Espresso';" alt="A rich shot of espresso" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Espresso</h2>
+                    <p class="mt-2 text-stone-600 text-sm">A strong, concentrated coffee, the foundation of every good day.</p>
+                </div>
+            </div>
+
+            <!-- Americano Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://www.fnb.co.id/wp-content/uploads/2023/03/Americano-Coffee-1920-x-1080-px.jpg" onerror="this.onerror=null;this.src='https://placehold.co/150x150/f5f5f4/57534e?text=Americano';" alt="An americano coffee" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Americano</h2>
+                    <p class="mt-2 text-stone-600 text-sm">A simple yet bold mix of espresso and hot water.</p>
+                </div>
+            </div>
+
+            <!-- Cappuccino Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.rznvwRkRqfTywRgYeJn3JAHaFk?rs=1&pid=ImgDetMain&o=7&rm=3" alt="A cappuccino with a thick layer of foam" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Cappuccino</h2>
+                    <p class="mt-2 text-stone-600 text-sm">Equal parts espresso, steamed milk, and a thick, frothy foam.</p>
+                </div>
+            </div>
+
+            <!-- Iced Americano Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://primarycoffee.com/wp-content/uploads/how-to-make-an-iced-americano.jpg" onerror="this.onerror=null;this.src='https://placehold.co/150x150/f5f5f4/57534e?text=Iced+Americano';" alt="An iced americano" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Iced Americano</h2>
+                    <p class="mt-2 text-stone-600 text-sm">Bold espresso diluted with cold water and served over ice.</p>
+                </div>
+            </div>
+
+            <!-- Iced Latte Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.qAYQ9c-Ikj0BN-DjFgaY8QHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" onerror="this.onerror=null;this.src='https://placehold.co/150x150/f5f5f4/57534e?text=Iced+Latte';" alt="An iced latte" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Iced Latte</h2>
+                    <p class="mt-2 text-stone-600 text-sm">Espresso with chilled milk and served over ice for a refreshing treat.</p>
+                </div>
+            </div>
+
+            <!-- Espresso Tonic Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://www.cocktails-road.fr/images/recipe/2022/02/espresso-tonic.jpg" onerror="this.onerror=null;this.src='https://placehold.co/150x150/f5f5f4/57534e?text=Espresso+Tonic';" alt="An espresso tonic" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Espresso Tonic</h2>
+                    <p class="mt-2 text-stone-600 text-sm">A unique, bubbly combination of espresso and tonic water over ice.</p>
+                </div>
+            </div>
+
+            <!-- Espresso Orange Item -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 p-4 rounded-lg hover:bg-neutral-50 transition-colors duration-300">
+                <img src="https://citrusamerica.com/wp-content/uploads/2023/03/Citrus-America_orange-espresso-scaled.jpg" onerror="this.onerror=null;this.src='https://placehold.co/150x150/f5f5f4/57534e?text=Espresso+Orange';" alt="An espresso with orange juice" class="w-full sm:w-36 h-36 object-cover rounded-lg shadow-sm">
+                <div class="flex-grow">
+                    <h2 class="header-font text-3xl font-bold text-neutral-900">Espresso Orange</h2>
+                    <p class="mt-2 text-stone-600 text-sm">Espresso poured over fresh orange juice, creating a layered, citrus delight.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
